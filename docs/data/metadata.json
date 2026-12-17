@@ -1,11 +1,11 @@
 {
   "title": "Mexico macro dashboard",
-  "last_successful_refresh_utc": "2026-12-17 01:01",
-  "last_successful_refresh_mexico_city": "2026-12-16 19:01",
-  "run_started_utc": "2026-12-17 01:00",
-  "run_finished_utc": "2026-12-17 01:01",
-  "run_id": "49946508168",
-  "run_url": "https://github.com/qmancodes/MXN-dashboard/actions/runs/49946508168",
+  "last_successful_refresh_utc": "2026-12-17 22:59",
+  "last_successful_refresh_mexico_city": "2026-12-17 16:59",
+  "run_started_utc": "2026-12-17 22:58",
+  "run_finished_utc": "2026-12-17 22:59",
+  "run_id": "50178240135",
+  "run_url": "https://github.com/qmancodes/MXN-dashboard/actions/runs/50178240135",
   "repository": "qmancodes/MXN-dashboard",
   "overall_status": "success",
   "failed_series": [],
@@ -22,17 +22,17 @@
       "frequency": "business-daily",
       "seasonal_adjustment": "Not seasonally adjusted",
       "transformation": "ma20 = mean of the last 20 business-day observations",
-      "latest_observation_date": "2026-12-16",
-      "latest_value": 19.966,
-      "rows": 3258,
+      "latest_observation_date": "2026-12-17",
+      "latest_value": 19.9257,
+      "rows": 3259,
       "fetch_status": "ok",
       "fetch_error": null,
       "sanity_check": {
         "rule": "value between 10 and 30",
         "passed": true,
-        "detail": "3007 values checked, min 14.56, max 25.12"
+        "detail": "3008 values checked, min 14.56, max 25.12"
       },
-      "fetched_at_utc": "2026-12-17T01:00:02Z"
+      "fetched_at_utc": "2026-12-17T22:58:29Z"
     },
     "banxico_target": {
       "id": "SF61745",
@@ -55,7 +55,7 @@
         "passed": true,
         "detail": "4357 values checked, min 3, max 11.25"
       },
-      "fetched_at_utc": "2026-12-17T01:00:03Z"
+      "fetched_at_utc": "2026-12-17T22:58:30Z"
     },
     "mbono10": {
       "id": "SF44071",
@@ -78,7 +78,7 @@
         "passed": true,
         "detail": "110 values checked, min 5.31, max 10.43"
       },
-      "fetched_at_utc": "2026-12-17T01:00:04Z"
+      "fetched_at_utc": "2026-12-17T22:58:31Z"
     },
     "rer_banxico": {
       "id": "SR1504",
@@ -101,7 +101,7 @@
         "passed": true,
         "detail": "143 values checked, min 84.5, max 127.4"
       },
-      "fetched_at_utc": "2026-12-17T01:00:05Z"
+      "fetched_at_utc": "2026-12-17T22:58:31Z"
     },
     "gdp": {
       "id": "736181",
@@ -124,7 +124,7 @@
         "passed": true,
         "detail": "47 values checked, min -20.47, max 22.51"
       },
-      "fetched_at_utc": "2026-12-17T01:00:07Z"
+      "fetched_at_utc": "2026-12-17T22:58:33Z"
     },
     "igae": {
       "id": "737219",
@@ -147,7 +147,7 @@
         "passed": true,
         "detail": "141 values checked, min -23.25, max 27.66"
       },
-      "fetched_at_utc": "2026-12-17T01:00:09Z"
+      "fetched_at_utc": "2026-12-17T22:58:35Z"
     },
     "inpc": {
       "id": "910392",
@@ -170,7 +170,7 @@
         "passed": true,
         "detail": "143 values checked, min 2.131, max 8.7"
       },
-      "fetched_at_utc": "2026-12-17T01:00:11Z"
+      "fetched_at_utc": "2026-12-17T22:58:38Z"
     },
     "inpc_core": {
       "id": "910393",
@@ -193,7 +193,7 @@
         "passed": true,
         "detail": "143 values checked, min 2.299, max 8.515"
       },
-      "fetched_at_utc": "2026-12-17T01:00:13Z"
+      "fetched_at_utc": "2026-12-17T22:58:40Z"
     },
     "unemployment": {
       "id": "444884",
@@ -216,7 +216,7 @@
         "passed": true,
         "detail": "139 values checked, min 2.48, max 5.008"
       },
-      "fetched_at_utc": "2026-12-17T01:00:15Z"
+      "fetched_at_utc": "2026-12-17T22:58:41Z"
     },
     "dff": {
       "id": "DFF",
@@ -229,17 +229,17 @@
       "frequency": "daily",
       "seasonal_adjustment": "Not seasonally adjusted",
       "transformation": "none",
-      "latest_observation_date": "2026-12-15",
+      "latest_observation_date": "2026-12-16",
       "latest_value": 4.14,
-      "rows": 4732,
+      "rows": 4733,
       "fetch_status": "ok",
       "fetch_error": null,
       "sanity_check": {
         "rule": "value between 0 and 20",
         "passed": true,
-        "detail": "4367 values checked, min 0.04, max 5.33"
+        "detail": "4368 values checked, min 0.04, max 5.33"
       },
-      "fetched_at_utc": "2026-12-17T01:00:24Z"
+      "fetched_at_utc": "2026-12-17T22:58:51Z"
     },
     "fed_lower": {
       "id": "DFEDTARL",
@@ -252,17 +252,17 @@
       "frequency": "daily",
       "seasonal_adjustment": "Not seasonally adjusted",
       "transformation": "none",
-      "latest_observation_date": "2026-12-16",
+      "latest_observation_date": "2026-12-17",
       "latest_value": 4.0,
-      "rows": 4733,
+      "rows": 4734,
       "fetch_status": "ok",
       "fetch_error": null,
       "sanity_check": {
         "rule": "value is a multiple of 0.25",
         "passed": true,
-        "detail": "4368 values checked, min 0, max 5.25"
+        "detail": "4369 values checked, min 0, max 5.25"
       },
-      "fetched_at_utc": "2026-12-17T01:00:35Z"
+      "fetched_at_utc": "2026-12-17T22:59:02Z"
     },
     "fed_upper": {
       "id": "DFEDTARU",
@@ -275,17 +275,17 @@
       "frequency": "daily",
       "seasonal_adjustment": "Not seasonally adjusted",
       "transformation": "none",
-      "latest_observation_date": "2026-12-16",
+      "latest_observation_date": "2026-12-17",
       "latest_value": 4.25,
-      "rows": 4733,
+      "rows": 4734,
       "fetch_status": "ok",
       "fetch_error": null,
       "sanity_check": {
         "rule": "value is a multiple of 0.25",
         "passed": true,
-        "detail": "4368 values checked, min 0.25, max 5.5"
+        "detail": "4369 values checked, min 0.25, max 5.5"
       },
-      "fetched_at_utc": "2026-12-17T01:00:45Z"
+      "fetched_at_utc": "2026-12-17T22:59:12Z"
     },
     "cpi_us": {
       "id": "CPIAUCSL",
@@ -308,7 +308,7 @@
         "passed": true,
         "detail": "142 values checked, min 234.7, max 337.5"
       },
-      "fetched_at_utc": "2026-12-17T01:00:55Z"
+      "fetched_at_utc": "2026-12-17T22:59:22Z"
     },
     "ust10": {
       "id": "DGS10",
@@ -321,17 +321,17 @@
       "frequency": "business-daily",
       "seasonal_adjustment": "Not seasonally adjusted",
       "transformation": "monthly mean of daily values in yields_monthly.csv",
-      "latest_observation_date": "2026-12-15",
-      "latest_value": 4.84,
-      "rows": 3239,
+      "latest_observation_date": "2026-12-16",
+      "latest_value": 4.9,
+      "rows": 3240,
       "fetch_status": "ok",
       "fetch_error": null,
       "sanity_check": {
         "rule": "value between 0 and 20",
         "passed": true,
-        "detail": "2989 values checked, min 0.52, max 5.31"
+        "detail": "2990 values checked, min 0.52, max 5.31"
       },
-      "fetched_at_utc": "2026-12-17T01:01:05Z"
+      "fetched_at_utc": "2026-12-17T22:59:32Z"
     }
   },
   "derived": {
@@ -344,9 +344,9 @@
         "fed_upper"
       ],
       "transformation": "spread_t = banxico_target_t − fed_upper_t (both carried forward on calendar days; stops at the earlier of the two latest dates)",
-      "latest_observation_date": "2026-12-16",
+      "latest_observation_date": "2026-12-17",
       "latest_value": 2.0,
-      "rows": 4733
+      "rows": 4734
     },
     "rer": {
       "name": "Real exchange rate MXN vs USD (own calculation and Banxico), sample average = 100",
@@ -376,7 +376,7 @@
       ],
       "transformation": "spread = Bono M 10y auction yield_t − DGS10 on the auction date (or the last earlier US business day)",
       "latest_observation_date": "2026-12-17",
-      "latest_value": 4.300000000000001,
+      "latest_value": 4.24,
       "rows": 119
     },
     "yields_monthly": {
@@ -389,7 +389,7 @@
       ],
       "transformation": "monthly mean of auction yields (Bono M) and of daily DGS10; spread = difference of the monthly means (months with an auction only)",
       "latest_observation_date": "2026-12-01",
-      "latest_value": 4.97,
+      "latest_value": 4.964166666666666,
       "rows": 156
     }
   }
