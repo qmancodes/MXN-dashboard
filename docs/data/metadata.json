@@ -1,14 +1,55 @@
 {
   "title": "Mexico macro dashboard",
-  "last_successful_refresh_utc": "2026-12-17 22:59",
-  "last_successful_refresh_mexico_city": "2026-12-17 16:59",
-  "run_started_utc": "2026-12-17 22:58",
-  "run_finished_utc": "2026-12-17 22:59",
-  "run_id": "50178240135",
-  "run_url": "https://github.com/qmancodes/MXN-dashboard/actions/runs/50178240135",
+  "last_successful_refresh_utc": "2026-12-18 23:00",
+  "last_successful_refresh_mexico_city": "2026-12-18 17:00",
+  "run_started_utc": "2026-12-18 22:59",
+  "run_finished_utc": "2026-12-18 23:00",
+  "run_id": "50406265026",
+  "run_url": "https://github.com/qmancodes/MXN-dashboard/actions/runs/50406265026",
   "repository": "qmancodes/MXN-dashboard",
-  "overall_status": "success",
-  "failed_series": [],
+  "overall_status": "success_with_kept_series",
+  "failed_series": [
+    {
+      "key": "dff",
+      "id": "DFF",
+      "status": "kept_previous",
+      "reason": "FetchError: HTTP 403 (not retried)",
+      "last_good_observation_date": "2026-12-16",
+      "last_good_fetch_utc": "2026-12-17T22:58:51Z"
+    },
+    {
+      "key": "fed_lower",
+      "id": "DFEDTARL",
+      "status": "kept_previous",
+      "reason": "FetchError: HTTP 403 (not retried)",
+      "last_good_observation_date": "2026-12-17",
+      "last_good_fetch_utc": "2026-12-17T22:59:02Z"
+    },
+    {
+      "key": "fed_upper",
+      "id": "DFEDTARU",
+      "status": "kept_previous",
+      "reason": "FetchError: HTTP 403 (not retried)",
+      "last_good_observation_date": "2026-12-17",
+      "last_good_fetch_utc": "2026-12-17T22:59:12Z"
+    },
+    {
+      "key": "cpi_us",
+      "id": "CPIAUCSL",
+      "status": "kept_previous",
+      "reason": "FetchError: HTTP 403 (not retried)",
+      "last_good_observation_date": "2026-11-01",
+      "last_good_fetch_utc": "2026-12-17T22:59:22Z"
+    },
+    {
+      "key": "ust10",
+      "id": "DGS10",
+      "status": "kept_previous",
+      "reason": "FetchError: HTTP 403 (not retried)",
+      "last_good_observation_date": "2026-12-16",
+      "last_good_fetch_utc": "2026-12-17T22:59:32Z"
+    }
+  ],
   "display_start": "2015-01-01",
   "series": {
     "fix": {
@@ -22,17 +63,17 @@
       "frequency": "business-daily",
       "seasonal_adjustment": "Not seasonally adjusted",
       "transformation": "ma20 = mean of the last 20 business-day observations",
-      "latest_observation_date": "2026-12-17",
-      "latest_value": 19.9257,
-      "rows": 3259,
+      "latest_observation_date": "2026-12-18",
+      "latest_value": 20.0927,
+      "rows": 3260,
       "fetch_status": "ok",
       "fetch_error": null,
       "sanity_check": {
         "rule": "value between 10 and 30",
         "passed": true,
-        "detail": "3008 values checked, min 14.56, max 25.12"
+        "detail": "3009 values checked, min 14.56, max 25.12"
       },
-      "fetched_at_utc": "2026-12-17T22:58:29Z"
+      "fetched_at_utc": "2026-12-18T22:59:20Z"
     },
     "banxico_target": {
       "id": "SF61745",
@@ -45,17 +86,17 @@
       "frequency": "daily",
       "seasonal_adjustment": "Not applicable",
       "transformation": "decision = 1 on the first day a new target level is in force (value_t != value_{t-1})",
-      "latest_observation_date": "2026-12-17",
+      "latest_observation_date": "2026-12-18",
       "latest_value": 6.25,
-      "rows": 4721,
+      "rows": 4722,
       "fetch_status": "ok",
       "fetch_error": null,
       "sanity_check": {
         "rule": "value is a multiple of 0.25",
         "passed": true,
-        "detail": "4357 values checked, min 3, max 11.25"
+        "detail": "4358 values checked, min 3, max 11.25"
       },
-      "fetched_at_utc": "2026-12-17T22:58:30Z"
+      "fetched_at_utc": "2026-12-18T22:59:21Z"
     },
     "mbono10": {
       "id": "SF44071",
@@ -78,7 +119,7 @@
         "passed": true,
         "detail": "110 values checked, min 5.31, max 10.43"
       },
-      "fetched_at_utc": "2026-12-17T22:58:31Z"
+      "fetched_at_utc": "2026-12-18T22:59:22Z"
     },
     "rer_banxico": {
       "id": "SR1504",
@@ -101,7 +142,7 @@
         "passed": true,
         "detail": "143 values checked, min 84.5, max 127.4"
       },
-      "fetched_at_utc": "2026-12-17T22:58:31Z"
+      "fetched_at_utc": "2026-12-18T22:59:23Z"
     },
     "gdp": {
       "id": "736181",
@@ -124,7 +165,7 @@
         "passed": true,
         "detail": "47 values checked, min -20.47, max 22.51"
       },
-      "fetched_at_utc": "2026-12-17T22:58:33Z"
+      "fetched_at_utc": "2026-12-18T22:59:24Z"
     },
     "igae": {
       "id": "737219",
@@ -147,7 +188,7 @@
         "passed": true,
         "detail": "141 values checked, min -23.25, max 27.66"
       },
-      "fetched_at_utc": "2026-12-17T22:58:35Z"
+      "fetched_at_utc": "2026-12-18T22:59:26Z"
     },
     "inpc": {
       "id": "910392",
@@ -170,7 +211,7 @@
         "passed": true,
         "detail": "143 values checked, min 2.131, max 8.7"
       },
-      "fetched_at_utc": "2026-12-17T22:58:38Z"
+      "fetched_at_utc": "2026-12-18T22:59:28Z"
     },
     "inpc_core": {
       "id": "910393",
@@ -193,7 +234,7 @@
         "passed": true,
         "detail": "143 values checked, min 2.299, max 8.515"
       },
-      "fetched_at_utc": "2026-12-17T22:58:40Z"
+      "fetched_at_utc": "2026-12-18T22:59:31Z"
     },
     "unemployment": {
       "id": "444884",
@@ -216,7 +257,7 @@
         "passed": true,
         "detail": "139 values checked, min 2.48, max 5.008"
       },
-      "fetched_at_utc": "2026-12-17T22:58:41Z"
+      "fetched_at_utc": "2026-12-18T22:59:33Z"
     },
     "dff": {
       "id": "DFF",
@@ -232,8 +273,8 @@
       "latest_observation_date": "2026-12-16",
       "latest_value": 4.14,
       "rows": 4733,
-      "fetch_status": "ok",
-      "fetch_error": null,
+      "fetch_status": "kept_previous",
+      "fetch_error": "FetchError: HTTP 403 (not retried)",
       "sanity_check": {
         "rule": "value between 0 and 20",
         "passed": true,
@@ -255,8 +296,8 @@
       "latest_observation_date": "2026-12-17",
       "latest_value": 4.0,
       "rows": 4734,
-      "fetch_status": "ok",
-      "fetch_error": null,
+      "fetch_status": "kept_previous",
+      "fetch_error": "FetchError: HTTP 403 (not retried)",
       "sanity_check": {
         "rule": "value is a multiple of 0.25",
         "passed": true,
@@ -278,8 +319,8 @@
       "latest_observation_date": "2026-12-17",
       "latest_value": 4.25,
       "rows": 4734,
-      "fetch_status": "ok",
-      "fetch_error": null,
+      "fetch_status": "kept_previous",
+      "fetch_error": "FetchError: HTTP 403 (not retried)",
       "sanity_check": {
         "rule": "value is a multiple of 0.25",
         "passed": true,
@@ -301,8 +342,8 @@
       "latest_observation_date": "2026-11-01",
       "latest_value": 337.196,
       "rows": 154,
-      "fetch_status": "ok",
-      "fetch_error": null,
+      "fetch_status": "kept_previous",
+      "fetch_error": "FetchError: HTTP 403 (not retried)",
       "sanity_check": {
         "rule": "value between 100 and 1000",
         "passed": true,
@@ -324,8 +365,8 @@
       "latest_observation_date": "2026-12-16",
       "latest_value": 4.9,
       "rows": 3240,
-      "fetch_status": "ok",
-      "fetch_error": null,
+      "fetch_status": "kept_previous",
+      "fetch_error": "FetchError: HTTP 403 (not retried)",
       "sanity_check": {
         "rule": "value between 0 and 20",
         "passed": true,
