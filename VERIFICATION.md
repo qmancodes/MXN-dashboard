@@ -21,7 +21,7 @@ How to check each source:
 | Series | Source & ID | Observation date | Dashboard value | Source value | Match? | Checked on | Notes |
 |---|---|---|---|---|---|---|---|
 | FIX exchange rate, MXN per USD (date of determination) | [Banxico SIE SF43718](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp) | 2024-01-02 | 17.0297 |  |  |  | fixed check; FIX dated by determination date |
-| FIX exchange rate, MXN per USD (date of determination) | [Banxico SIE SF43718](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp) | 2026-12-21 | 19.9452 |  |  |  | FIX dated by determination date |
+| FIX exchange rate, MXN per USD (date of determination) | [Banxico SIE SF43718](https://www.banxico.org.mx/tipcamb/tipCamMIAction.do?idioma=sp) | 2026-12-22 | 19.964 |  |  |  | FIX dated by determination date |
 | Banxico target for the overnight interbank interest rate | [Banxico SIE SF61745](https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/anuncios-politica-monetaria-t.html) | 2024-01-01 | 11.25 |  |  |  | fixed check |
 | Banxico target for the overnight interbank interest rate | [Banxico SIE SF61745](https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/anuncios-politica-monetaria-t.html) | 2026-12-22 | 6.25 |  |  |  |  |
 | 10-year fixed-rate Bono M, weighted yield at primary auction | [Banxico SIE SF44071](https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?sector=18&accion=consultarCuadro&idCuadro=CF107&locale=es) | 2023-12-14 | 9.39 |  |  |  | fixed check; auction date |
@@ -39,24 +39,24 @@ How to check each source:
 | Unemployment rate (ENOE monthly, national, 15+), seasonally adjusted | [INEGI BIE 444884](https://www.inegi.org.mx/app/indicadores/?tm=0&ind=444884) | 2024-01-01 | 2.7736 |  |  |  | fixed check; month 2024-01 |
 | Unemployment rate (ENOE monthly, national, 15+), seasonally adjusted | [INEGI BIE 444884](https://www.inegi.org.mx/app/indicadores/?tm=0&ind=444884) | 2026-10-01 | 2.9793 |  |  |  | month 2026-10 |
 | Effective federal funds rate | [FRED DFF](https://fred.stlouisfed.org/series/DFF) | 2024-01-01 | 5.33 |  |  |  | fixed check |
-| Effective federal funds rate | [FRED DFF](https://fred.stlouisfed.org/series/DFF) | 2026-12-18 | 4.14 |  |  |  |  |
+| Effective federal funds rate | [FRED DFF](https://fred.stlouisfed.org/series/DFF) | 2026-12-21 | 4.14 |  |  |  |  |
 | Federal funds target range, lower limit | [FRED DFEDTARL](https://fred.stlouisfed.org/series/DFEDTARL) | 2024-01-01 | 5.25 |  |  |  | fixed check |
-| Federal funds target range, lower limit | [FRED DFEDTARL](https://fred.stlouisfed.org/series/DFEDTARL) | 2026-12-21 | 4 |  |  |  |  |
+| Federal funds target range, lower limit | [FRED DFEDTARL](https://fred.stlouisfed.org/series/DFEDTARL) | 2026-12-22 | 4 |  |  |  |  |
 | Federal funds target range, upper limit | [FRED DFEDTARU](https://fred.stlouisfed.org/series/DFEDTARU) | 2024-01-01 | 5.5 |  |  |  | fixed check |
-| Federal funds target range, upper limit | [FRED DFEDTARU](https://fred.stlouisfed.org/series/DFEDTARU) | 2026-12-21 | 4.25 |  |  |  |  |
+| Federal funds target range, upper limit | [FRED DFEDTARU](https://fred.stlouisfed.org/series/DFEDTARU) | 2026-12-22 | 4.25 |  |  |  |  |
 | US CPI, all urban consumers, all items, SA | [FRED CPIAUCSL](https://fred.stlouisfed.org/series/CPIAUCSL) | 2024-01-01 | 309.698 |  |  |  | fixed check; month 2024-01 |
 | US CPI, all urban consumers, all items, SA | [FRED CPIAUCSL](https://fred.stlouisfed.org/series/CPIAUCSL) | 2026-11-01 | 337.196 |  |  |  | month 2026-11 |
 | US 10-year Treasury constant maturity yield | [FRED DGS10](https://fred.stlouisfed.org/series/DGS10) | 2024-01-02 | 3.95 |  |  |  | fixed check |
-| US 10-year Treasury constant maturity yield | [FRED DGS10](https://fred.stlouisfed.org/series/DGS10) | 2026-12-18 | 4.98 |  |  |  |  |
+| US 10-year Treasury constant maturity yield | [FRED DGS10](https://fred.stlouisfed.org/series/DGS10) | 2026-12-21 | 5.02 |  |  |  |  |
 <!-- VERIFICATION_TABLE_END -->
 
 ## Automated sanity checks (latest run)
 
-Run started 2026-12-22 01:44 UTC; overall status **success**; run ID 50947374855.
+Run started 2026-12-22 23:55 UTC; overall status **success**; run ID 51202637808.
 
 | Series | ID | Fetch status | Latest observation | Sanity rule | Result | Detail |
 |---|---|---|---|---|---|---|
-| fix | SF43718 | ok | 2026-12-21 | value between 10 and 30 | pass | 3010 values checked, min 14.56, max 25.12 |
+| fix | SF43718 | ok | 2026-12-22 | value between 10 and 30 | pass | 3011 values checked, min 14.56, max 25.12 |
 | banxico_target | SF61745 | ok | 2026-12-22 | value is a multiple of 0.25 | pass | 4362 values checked, min 3, max 11.25 |
 | mbono10 | SF44071 | ok | 2026-12-17 | value between 0 and 20 | pass | 110 values checked, min 5.31, max 10.43 |
 | rer_banxico | SR1504 | ok | 2026-11-01 | rebased_avg between 30 and 300 | pass | 143 values checked, min 84.5, max 127.4 |
@@ -65,10 +65,10 @@ Run started 2026-12-22 01:44 UTC; overall status **success**; run ID 50947374855
 | inpc | 910392 | ok | 2026-11-01 | yoy between -5 and 30 | pass | 143 values checked, min 2.131, max 8.7 |
 | inpc_core | 910393 | ok | 2026-11-01 | yoy between -5 and 30 | pass | 143 values checked, min 2.299, max 8.515 |
 | unemployment | 444884 | ok | 2026-10-01 | value between 0 and 15 | pass | 139 values checked, min 2.48, max 5.008 |
-| dff | DFF | ok | 2026-12-18 | value between 0 and 20 | pass | 4370 values checked, min 0.04, max 5.33 |
-| fed_lower | DFEDTARL | ok | 2026-12-21 | value is a multiple of 0.25 | pass | 4373 values checked, min 0, max 5.25 |
-| fed_upper | DFEDTARU | ok | 2026-12-21 | value is a multiple of 0.25 | pass | 4373 values checked, min 0.25, max 5.5 |
+| dff | DFF | ok | 2026-12-21 | value between 0 and 20 | pass | 4373 values checked, min 0.04, max 5.33 |
+| fed_lower | DFEDTARL | ok | 2026-12-22 | value is a multiple of 0.25 | pass | 4374 values checked, min 0, max 5.25 |
+| fed_upper | DFEDTARU | ok | 2026-12-22 | value is a multiple of 0.25 | pass | 4374 values checked, min 0.25, max 5.5 |
 | cpi_us | CPIAUCSL | ok | 2026-11-01 | value between 100 and 1000 | pass | 142 values checked, min 234.7, max 337.5 |
-| ust10 | DGS10 | ok | 2026-12-18 | value between 0 and 20 | pass | 2992 values checked, min 0.52, max 5.31 |
+| ust10 | DGS10 | ok | 2026-12-21 | value between 0 and 20 | pass | 2993 values checked, min 0.52, max 5.31 |
 
 Real exchange rate cross-check: correlation between the own calculation and Banxico's SR1504 (both sample average = 100) is **0.999** over 142 months (2015-01 to 2026-11).
